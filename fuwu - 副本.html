@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MirrorWise Service Agreement</title>
+    <meta name="description" content="MirrorWise Service Agreement: the rights and obligations of both parties when using our AI dialogue service.">
+    <link rel="stylesheet" href="assets/ui.css">
+    <script>
+        /* 首屏渲染前应用已保存主题，避免深色模式闪白（与全站共用同一存储键） */
+        try {
+            var savedTheme = localStorage.getItem('theme-toggle-state');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        } catch (err) { /* 隐私模式下忽略 */ }
+    </script>
+</head>
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-back" viewBox="0 0 24 24"><path d="M19.5 12h-15M10 5.5L3.5 12 10 18.5"/></symbol>
+        <symbol id="i-message" viewBox="0 0 24 24"><path d="M20.5 11.7a7.6 7.6 0 0 1-8.2 7.6 8.7 8.7 0 0 1-3.4-.8L4 20l1.4-4.2a7.6 7.6 0 0 1-.9-3.6 7.6 7.6 0 0 1 7.6-7.6h.4a7.6 7.6 0 0 1 8 7.6z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M2.8 7l8.4 5.6a1.5 1.5 0 0 0 1.6 0L21.2 7"/></symbol>
+        <symbol id="i-hash" viewBox="0 0 24 24"><path d="M9.5 3.5L7 20.5M17 3.5l-2.5 17M3.5 9h17M3 15h17"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3.5H7.5A2 2 0 0 0 5.5 5.5v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8z"/><path d="M14 3.5V8h4M8.5 12.5h7M8.5 16h5"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+        <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4.5 12h14M13 6.5l6 5.5-6 5.5"/></symbol>
+    </svg>
+
+    <header class="site-header">
+        <div class="inner">
+            <a class="brand" href="en.html" aria-label="MirrorWise home">
+                <span class="brand-mark"><img src="tu/13.png" alt="MirrorWise logo"></span>
+                <span>MirrorWise</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="en.html#features">Features</a>
+                <a href="en.html#scenes">Scenes</a>
+                <a href="tupian - 副本.html">Photos</a>
+                <a href="en.html#guide">Guide</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Toggle color theme">
+                    <span class="theme-toggle-knob">
+                        <svg class="theme-icon sun-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        <svg class="theme-icon moon-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </span>
+                </button>
+                <a href="fuwu.html" class="lang-btn" hreflang="zh-CN" title="中文">中文</a>
+                <a href="mo - 副本.html" class="btn btn-primary btn-sm">Open App</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="container">
+            <div class="page-head">
+                <a class="back-link" href="en.html"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-back"></use></svg>Back to home</a>
+                <h1>MirrorWise Service Agreement</h1>
+                <p class="page-sub">Rights and obligations for using our AI dialogue service</p>
+            </div>
+
+            <article class="doc">
+                <div class="doc-head">
+                    <h2>MirrorWise Service Agreement</h2>
+                    <div class="doc-meta"><span>Effective: September 14, 2030</span><span>Updated: September 14, 2030</span></div>
+                </div>
+                <div class="prose">
+                    <p>Welcome to <strong>MirrorWise</strong>! This agreement is jointly entered into by <strong>Human-Machine Technology Co., Ltd.</strong> (hereinafter "we") and users, clarifying the rights and obligations of both parties in using AI dialogue services (hereinafter "this service"). Please read carefully; your registration, login, or use behavior shall be deemed as consent to be bound by this agreement.</p>
+
+                    <section>
+                        <h2>I. User Qualifications and Usage Specifications</h2>
+                        <h3>Age and Authorization</h3>
+                        <ul>
+                            <li>You must be at least 18 years old, or use the service with guardian consent (users aged 13-17 need to submit written authorization from a guardian). Minors using the service must have their guardians assume supervision responsibility.</li>
+                            <li>You promise to register with your real identity, not to buy, sell, or borrow accounts, and account ownership belongs to us. Accounts that have not been logged in for 6 consecutive months may be recovered.</li>
+                        </ul>
+
+                        <h3>Legal Use Obligations</h3>
+                        <ul>
+                            <li>It is prohibited to use this service for illegal activities (such as fraud, spreading prohibited information), infringe on others' rights (such as plagiarism, defamation), or interfere with service operation (such as malicious spamming, attacking servers).</li>
+                            <li>AI-generated content shall not be used in scenarios requiring high accuracy such as commercial promotion or legal documents, otherwise you shall bear the risks yourself.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>II. Content Responsibility and Intellectual Property</h2>
+                        <h3>User Content</h3>
+                        <ul>
+                            <li>You own the copyright to the text, voice, images and other content you send (hereinafter "user content"), but you grant us a free, non-exclusive global license to optimize services and display cases (which can be anonymized).</li>
+                            <li>We have the right to delete illegal content and do not assume review obligations. If disputes arise due to user content, you shall bear all legal responsibilities.</li>
+                        </ul>
+
+                        <h3>AI-Generated Content</h3>
+                        <ul>
+                            <li>Replies, suggestions and other content generated by MirrorWise based on algorithms (hereinafter "AI content") are for reference only, and we do not guarantee their accuracy, applicability or safety. We shall not be liable for losses caused by your reliance on AI content.</li>
+                            <li>The intellectual property rights of AI content belong to us and shall not be used for commercial purposes without permission.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>III. Service Description and Limitations</h2>
+                        <h3>Features and Payment</h3>
+                        <ul>
+                            <li>Basic dialogue functions are free, while some advanced functions (such as long text analysis, customized templates) require paid subscription. Subscription fees and cycles are subject to page display, and no refunds are supported after activation (except for statutory exceptions).</li>
+                            <li>We may unilaterally adjust functions or charging standards, and will announce it in the App 7 days in advance. Your continued use shall be deemed as acceptance of the changes.</li>
+                        </ul>
+
+                        <h3>Service Termination</h3>
+                        <ul>
+                            <li>If you violate the agreement, we have the right to block your account and terminate services without notice. After account cancellation, all historical conversations will be deleted and cannot be recovered.</li>
+                            <li>If we suspend services due to technical upgrades, policy adjustments, etc., we will announce it 30 days in advance and will not be liable for losses incurred by users.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>IV. Disclaimer and Liability Limitations</h2>
+                        <ul>
+                            <li><strong>Disclaimer</strong>: This service is provided "as is" and does not guarantee no interruptions or errors. We shall not be liable for service anomalies caused by network fluctuations or third-party failures (such as cloud services).</li>
+                            <li><strong>Liability Cap</strong>: If your damage is caused by our negligence, the total compensation shall not exceed the service fees you actually paid within 12 months before the dispute occurred (or not exceed 100 yuan if no payment was made).</li>
+                            <li><strong>Privacy Association</strong>: The protection of your personal information is governed by the <a href="yinsi - 副本.html">MirrorWise Privacy Policy</a>, please be sure to read it simultaneously.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>V. Other Terms</h2>
+
+                        <h3>Agreement Changes</h3>
+                        <p>We may unilaterally modify the agreement. Major changes (such as expanding the scope of disclaimer) will be notified through pop-ups and emails, and your continued use shall be deemed as consent.</p>
+
+                        <h3>Dispute Resolution</h3>
+                        <p>Disputes arising from this agreement shall first be resolved through friendly negotiation between the parties; if negotiation fails, they shall be submitted to the court with jurisdiction in your location for litigation.</p>
+
+                        <h3>Contact Us</h3>
+                        <p>If you have any questions, you can contact us through the following methods:</p>
+                        <ul>
+                            <li>In-App path: "Settings - Help Center"</li>
+                            <li>Customer service email: <strong>gzM15585037137@126.com</strong></li>
+                        </ul>
+                        <p>We will reply to your inquiry within 7 working days.</p>
+                    </section>
+
+                    <p><strong>MirrorWise is committed to providing safe and compliant AI services. Thank you for your understanding and support!</strong></p>
+
+                    <hr class="divider">
+
+                    <p>Note: This agreement is formulated based on the "Civil Code of the People's Republic of China", "Network Security Law of the People's Republic of China" and other laws and regulations. If it conflicts with the laws of your location, the valid local legal provisions shall prevail.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="en.html">
+                        <span class="brand-mark"><img src="tu/13.png" alt="MirrorWise logo"></span>
+                        <span>MirrorWise</span>
+                    </a>
+                    <p>Empowering communication with technology, so every word carries warmth and strength.</p>
+                    <div class="socials">
+                        <a href="weixin - 副本.html" aria-label="WeChat"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-message"></use></svg></a>
+                        <a href="wangyi - 副本.html" aria-label="Email"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-mail"></use></svg></a>
+                        <a href="qq - 副本.html" aria-label="QQ"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-hash"></use></svg></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="mo - 副本.html">Smart Reply</a></li>
+                        <li><a href="cuowu - 副本.html">Scene Practice</a></li>
+                        <li><a href="gengduo - 副本.html">More Features</a></li>
+                        <li><a href="tupian - 副本.html">Our Photos</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="en.html#guide">User Guide</a></li>
+                        <li><a href="guanyu - 副本.html">About Us</a></li>
+                        <li><a href="wangyi - 副本.html">Contact Us</a></li>
+                        <li><a href="theme-toggle.html">Theme Demo</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="yinsi - 副本.html">Privacy Policy</a></li>
+                        <li><a href="fuwu - 副本.html">Terms of Service</a></li>
+                        <li><a href="cookie - 副本.html">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MirrorWise Technology Co., Ltd. All rights reserved.</p>
+                <div>
+                    <a href="yinsi - 副本.html">Privacy Policy</a>
+                    <a href="fuwu - 副本.html">Terms of Service</a>
+                    <a href="cookie - 副本.html">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/ui.js" defer></script>
+<script src="assets/page-transition.js" defer></script>
+</body>
+</html>
