@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户协议</title>
+    <meta name="description" content="用户协议：说明你与本应用开发者之间就使用本应用所订立的协议内容。">
+    <link rel="stylesheet" href="assets/ui.css">
+    <script>
+        try {
+            var savedTheme = localStorage.getItem('theme-toggle-state');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        } catch (err) {}
+    </script>
+</head>
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-back" viewBox="0 0 24 24"><path d="M19.5 12h-15M10 5.5L3.5 12 10 18.5"/></symbol>
+        <symbol id="i-message" viewBox="0 0 24 24"><path d="M20.5 11.7a7.6 7.6 0 0 1-8.2 7.6 8.7 8.7 0 0 1-3.4-.8L4 20l1.4-4.2a7.6 7.6 0 0 1-.9-3.6 7.6 7.6 0 0 1 7.6-7.6h.4a7.6 7.6 0 0 1 8 7.6z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M2.8 7l8.4 5.6a1.5 1.5 0 0 0 1.6 0L21.2 7"/></symbol>
+        <symbol id="i-hash" viewBox="0 0 24 24"><path d="M9.5 3.5L7 20.5M17 3.5l-2.5 17M3.5 9h17M3 15h17"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3.5H7.5A2 2 0 0 0 5.5 5.5v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8z"/><path d="M14 3.5V8h4M8.5 12.5h7M8.5 16h5"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+        <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4.5 12h14M13 6.5l6 5.5-6 5.5"/></symbol>
+    </svg>
+
+    <header class="site-header">
+        <div class="inner">
+            <a class="brand" href="index.html" aria-label="魔镜智言 首页">
+                <span class="brand-mark"><img src="tu/13.png" alt="魔镜智言 Logo"></span>
+                <span>魔镜智言</span>
+            </a>
+            <nav class="nav-links" aria-label="主导航">
+                <a href="index.html#features">功能</a>
+                <a href="index.html#scenes">场景</a>
+                <a href="tupian.html">照片</a>
+                <a href="index.html#guide">指南</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="切换深浅色主题">
+                    <span class="theme-toggle-knob">
+                        <svg class="theme-icon sun-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        <svg class="theme-icon moon-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </span>
+                </button>
+                <a href="fuwu - 副本.html" class="lang-btn" hreflang="en" title="English">EN</a>
+                <a href="mo.html" class="btn btn-primary btn-sm">立即体验</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="container">
+            <div class="page-head">
+                <a class="back-link" href="index.html"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-back"></use></svg>返回首页</a>
+                <h1>用户协议</h1>
+                <p class="page-sub">使用本应用所订立的协议内容</p>
+            </div>
+
+            <article class="doc">
+                <div class="doc-head">
+                    <h2>用户协议</h2>
+                    <div class="doc-meta"><span>生效日期：2025年1月1日</span><span>更新日期：2026年7月30日</span></div>
+                </div>
+                <div class="prose">
+                    <p>欢迎使用 MiniBrowser（以下简称"本应用"）。请在使用本应用前仔细阅读并充分理解本协议的全部内容。你下载、安装或使用本应用，即视为你已阅读并同意接受本协议的约束。</p>
+
+                    <section>
+                        <h2>一、协议主体</h2>
+                        <p>本协议是你（以下简称"用户"）与本应用开发者之间就使用本应用所订立的协议。</p>
+                    </section>
+
+                    <section>
+                        <h2>二、服务内容</h2>
+                        <p>本应用为用户提供以下功能：</p>
+                        <ul>
+                            <li>网页浏览功能，包括前进、后退、刷新、主页等基础操作；</li>
+                            <li>多搜索引擎搜索功能；</li>
+                            <li>书签管理、历史记录、下载管理；</li>
+                            <li>页面翻译、查看源码、查看图片等辅助功能；</li>
+                            <li>无痕模式、电脑模式、夜间模式、全屏模式等场景化设置；</li>
+                            <li>二维码扫描功能。</li>
+                        </ul>
+                        <p>本应用开发者保留随时修改、中止或终止部分或全部服务的权利。</p>
+                    </section>
+
+                    <section>
+                        <h2>三、用户行为规范</h2>
+                        <p>用户在使用本应用时应遵守中华人民共和国相关法律法规，不得利用本应用从事以下行为：</p>
+                        <ul>
+                            <li>违反宪法或法律法规的行为；</li>
+                            <li>危害国家安全、泄露国家秘密、颠覆国家政权、破坏国家统一的行为；</li>
+                            <li>损害国家荣誉和利益的行为；</li>
+                            <li>煽动民族仇恨、民族歧视，破坏民族团结的行为；</li>
+                            <li>破坏国家宗教政策，宣扬邪教和封建迷信的行为；</li>
+                            <li>散布谣言，扰乱社会秩序，破坏社会稳定的行为；</li>
+                            <li>散布淫秽、色情、赌博、暴力、凶杀、恐怖或教唆犯罪的行为；</li>
+                            <li>侮辱或诽谤他人，侵害他人合法权益的行为；</li>
+                            <li>侵害他人知识产权、商业秘密等合法权益的行为；</li>
+                            <li>制作、传播计算机病毒等破坏性程序的行为；</li>
+                            <li>其他法律法规禁止的行为。</li>
+                        </ul>
+                        <p>用户须对自己在使用本应用过程中的行为承担全部法律责任。</p>
+                    </section>
+
+                    <section>
+                        <h2>四、知识产权</h2>
+                        <ul>
+                            <li>本应用的软件代码、界面设计、图标、文字等内容的知识产权归本应用开发者所有；</li>
+                            <li>用户通过本应用访问的第三方网页、图片、视频等内容，其知识产权归原权利人所有；</li>
+                            <li>未经本应用开发者书面许可，用户不得复制、修改、传播本应用的任何部分。</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>五、免责声明</h2>
+                        <ul>
+                            <li><strong>第三方内容：</strong>本应用仅作为浏览工具，不控制所访问网页的内容。对于用户通过本应用访问的第三方网页内容，本应用不承担任何责任。</li>
+                            <li><strong>翻译结果：</strong>翻译功能由第三方服务提供，翻译结果仅供参考，本应用不对翻译准确性承担责任。</li>
+                            <li><strong>下载内容：</strong>用户应自行承担下载内容的合法性及安全性责任，本应用不对下载内容承担责任。</li>
+                            <li><strong>服务中断：</strong>因系统维护、网络故障、设备问题或其他不可抗力导致服务中断，本应用不承担责任。</li>
+                            <li><strong>用户行为：</strong>因用户违反本协议或法律法规而导致的任何后果，由用户自行承担。</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>六、隐私保护</h2>
+                        <p>本应用对用户信息的处理详见《隐私政策》。本协议与《隐私政策》共同构成完整的用户协议体系。</p>
+                    </section>
+
+                    <section>
+                        <h2>七、协议变更</h2>
+                        <p>本应用开发者有权根据法律法规变化或业务调整修订本协议，修订后的协议将在应用内或本页面公布。若用户继续使用本应用，即视为接受修订后的协议；若不同意，请停止使用并卸载本应用。</p>
+                    </section>
+
+                    <section>
+                        <h2>八、适用法律与争议解决</h2>
+                        <ul>
+                            <li>本协议的订立、执行和解释适用中华人民共和国法律；</li>
+                            <li>因本协议产生的争议，双方应首先协商解决；协商不成的，任何一方可向本应用开发者所在地有管辖权的人民法院提起诉讼。</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>九、其他</h2>
+                        <ul>
+                            <li>本协议任何条款被认定为无效或不可执行，不影响其他条款的效力；</li>
+                            <li>本协议自用户开始使用本应用时生效。</li>
+                        </ul>
+                    </section>
+
+                    <hr class="divider">
+
+                    <h3>联系方式</h3>
+                    <p>如对本协议有任何疑问，可通过以下方式联系开发者：</p>
+                    <p>邮箱：support@minibrowser.example.com</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark"><img src="tu/13.png" alt="魔镜智言 Logo"></span>
+                        <span>魔镜智言</span>
+                    </a>
+                    <p>用科技赋能沟通，让表达更有温度与力量。</p>
+                    <div class="socials">
+                        <a href="weixin.html" aria-label="微信"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-message"></use></svg></a>
+                        <a href="wangyi.html" aria-label="邮箱"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-mail"></use></svg></a>
+                        <a href="qq.html" aria-label="QQ"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-hash"></use></svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>功能入口</h4>
+                    <ul>
+                        <li><a href="mo.html">智能回答</a></li>
+                        <li><a href="cuowu.html">场景演练</a></li>
+                        <li><a href="gengduo.html">更多功能</a></li>
+                        <li><a href="tupian.html">我们的照片</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>资源</h4>
+                    <ul>
+                        <li><a href="index.html#guide">使用指南</a></li>
+                        <li><a href="guanyu.html">关于我们</a></li>
+                        <li><a href="wangyi.html">联系我们</a></li>
+                        <li><a href="theme-toggle.html">主题演示</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>法律条款</h4>
+                    <ul>
+                        <li><a href="yinsi.html">隐私政策</a></li>
+                        <li><a href="fuwu.html">服务协议</a></li>
+                        <li><a href="cookie.html">Cookie 政策</a></li>
+                        <li><a href="yinsihw.html">隐私说明</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 魔镜智言科技有限公司. 保留所有权利.</p>
+                <div>
+                    <a href="yinsi.html">隐私政策</a>
+                    <a href="fuwu.html">服务协议</a>
+                    <a href="cookie.html">Cookie 政策</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/ui.js" defer></script>
+<script src="assets/page-transition.js" defer></script>
+</body>
+</html>
