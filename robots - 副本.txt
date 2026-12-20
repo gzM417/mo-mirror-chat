@@ -1,0 +1,8 @@
+# 允许所有爬虫访问（如果想限制特定爬虫，可修改User-agent）
+User-agent: *
+Disallow: /admin/  # 禁止抓取后台管理页面（保护敏感内容）
+Disallow: /private/ # 禁止抓取私有目录
+Allow: /           # 允许抓取其他所有页面
+
+# 关键：告诉爬虫sitemap.xml的位置，让爬虫直接找到网站地图
+Sitemap: https://www.1558503.xyz/sitemap.xml
