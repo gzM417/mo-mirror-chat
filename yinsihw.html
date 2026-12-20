@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策</title>
+    <meta name="description" content="隐私政策：说明本应用如何收集、使用、存储和保护你的信息。">
+    <link rel="stylesheet" href="assets/ui.css">
+    <script>
+        try {
+            var savedTheme = localStorage.getItem('theme-toggle-state');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        } catch (err) {}
+    </script>
+</head>
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-back" viewBox="0 0 24 24"><path d="M19.5 12h-15M10 5.5L3.5 12 10 18.5"/></symbol>
+        <symbol id="i-message" viewBox="0 0 24 24"><path d="M20.5 11.7a7.6 7.6 0 0 1-8.2 7.6 8.7 8.7 0 0 1-3.4-.8L4 20l1.4-4.2a7.6 7.6 0 0 1-.9-3.6 7.6 7.6 0 0 1 7.6-7.6h.4a7.6 7.6 0 0 1 8 7.6z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M2.8 7l8.4 5.6a1.5 1.5 0 0 0 1.6 0L21.2 7"/></symbol>
+        <symbol id="i-hash" viewBox="0 0 24 24"><path d="M9.5 3.5L7 20.5M17 3.5l-2.5 17M3.5 9h17M3 15h17"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3.5H7.5A2 2 0 0 0 5.5 5.5v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8z"/><path d="M14 3.5V8h4M8.5 12.5h7M8.5 16h5"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+        <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4.5 12h14M13 6.5l6 5.5-6 5.5"/></symbol>
+    </svg>
+
+    <header class="site-header">
+        <div class="inner">
+            <a class="brand" href="index.html" aria-label="魔镜智言 首页">
+                <span class="brand-mark"><img src="tu/13.png" alt="魔镜智言 Logo"></span>
+                <span>魔镜智言</span>
+            </a>
+            <nav class="nav-links" aria-label="主导航">
+                <a href="index.html#features">功能</a>
+                <a href="index.html#scenes">场景</a>
+                <a href="tupian.html">照片</a>
+                <a href="index.html#guide">指南</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="切换深浅色主题">
+                    <span class="theme-toggle-knob">
+                        <svg class="theme-icon sun-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        <svg class="theme-icon moon-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </span>
+                </button>
+                <a href="yinsi - 副本.html" class="lang-btn" hreflang="en" title="English">EN</a>
+                <a href="mo.html" class="btn btn-primary btn-sm">立即体验</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="container">
+            <div class="page-head">
+                <a class="back-link" href="index.html"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-back"></use></svg>返回首页</a>
+                <h1>隐私政策</h1>
+                <p class="page-sub">本应用如何收集、使用、存储和保护你的信息</p>
+            </div>
+
+            <article class="doc">
+                <div class="doc-head">
+                    <h2>隐私政策</h2>
+                    <div class="doc-meta"><span>生效日期：2025年1月1日</span><span>更新日期：2026年7月30日</span></div>
+                </div>
+                <div class="prose">
+                    <p>MiniBrowser（以下简称"本应用"）是一款轻量级网页浏览工具。我们深知个人信息对你的重要性，本隐私政策旨在透明地说明本应用如何收集、使用、存储和保护你的信息。请你在使用前仔细阅读本政策。</p>
+
+                    <section>
+                        <h2>一、我们收集的信息</h2>
+                        <p>本应用遵循"最小必要"原则，仅收集为提供浏览功能所必需的信息：</p>
+                        <ul>
+                            <li><strong>本地存储数据：</strong>书签、历史记录、下载记录、设置项（如搜索引擎、字号、夜间模式、电脑模式偏好）均保存在你的设备本地，不会上传到任何服务器。</li>
+                            <li><strong>网络请求：</strong>当你主动输入网址或搜索关键词时，本应用会向目标网站或你所选搜索引擎（如必应、百度等）发起网络请求，请求内容仅用于完成网页加载。</li>
+                            <li><strong>翻译请求：</strong>当你使用"翻译"功能时，页面文本会发送至 Microsoft Translator 服务以获取翻译结果。</li>
+                            <li><strong>下载文件：</strong>下载文件时需要访问设备存储以保存文件，文件保存路径仅用于在下载列表中显示。</li>
+                            <li><strong>二维码扫描：</strong>当主动使用扫一扫功能时，需要调用设备摄像头识别二维码内容。</li>
+                        </ul>
+                        <p>本应用<strong>不收集</strong>你的设备标识、位置信息、通讯录、短信或其他个人敏感信息。</p>
+                    </section>
+
+                    <section>
+                        <h2>二、信息的使用</h2>
+                        <p>收集到的信息仅用于以下目的：</p>
+                        <ul>
+                            <li>实现网页浏览、搜索、书签、历史记录等核心功能；</li>
+                            <li>实现页面翻译功能；</li>
+                            <li>保存下载文件至设备；</li>
+                            <li>根据你的偏好提供个性化体验（如夜间模式、字号设置）。</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>三、信息的存储</h2>
+                        <ul>
+                            <li>所有本地数据（书签、历史、设置等）均存储在你的设备本地，不会同步至云端；</li>
+                            <li>清除应用数据或卸载应用后，上述本地数据将一并删除；</li>
+                            <li>你可在"历史记录"或"下载列表"中随时手动删除对应数据。</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>四、信息的共享与披露</h2>
+                        <p>本应用<strong>不会</strong>向任何第三方出售、出租或交易你的个人信息。仅在以下情形下可能共享必要信息：</p>
+                        <ul>
+                            <li>为实现功能而必要：如翻译时将页面文本发送至 Microsoft Translator；</li>
+                            <li>法律法规要求或应政府主管部门合法要求时。</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>五、第三方服务</h2>
+                        <p>本应用在使用以下功能时会与第三方服务通信，这些服务有其独立的隐私政策：</p>
+                        <ul>
+                            <li>搜索引擎服务（必应、百度、Google、搜狗、360、DuckDuckGo）；</li>
+                            <li>Microsoft Translator 翻译服务；</li>
+                            <li>你所访问的目标网站。</li>
+                        </ul>
+                        <p>请你查阅上述第三方的隐私政策以了解其数据处理方式。</p>
+                    </section>
+
+                    <section>
+                        <h2>六、信息安全</h2>
+                        <p>本应用采用 HTTPS 等安全协议进行网络通信，并采取合理措施保护你的本地数据安全。但请理解，互联网传输无法保证 100% 安全。</p>
+                    </section>
+
+                    <section>
+                        <h2>七、未成年人保护</h2>
+                        <p>本应用不面向 14 岁以下未成年人使用。若你是未成年人，请在监护人指导下使用，并避免访问不适宜内容。</p>
+                    </section>
+
+                    <section>
+                        <h2>八、你的权利</h2>
+                        <ul>
+                            <li>你可在应用内查看、删除书签与历史记录；</li>
+                            <li>你可清除下载记录；</li>
+                            <li>你可随时卸载本应用以删除所有本地数据。</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>九、隐私政策更新</h2>
+                        <p>本政策可能不时更新，更新后将在应用内或本页面公布。继续使用本应用即视为你同意更新后的政策。</p>
+                    </section>
+
+                    <hr class="divider">
+
+                    <h3>联系方式</h3>
+                    <p>如对本隐私政策有任何疑问，可通过以下方式联系开发者：</p>
+                    <p>邮箱：support@minibrowser.example.com</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark"><img src="tu/13.png" alt="魔镜智言 Logo"></span>
+                        <span>魔镜智言</span>
+                    </a>
+                    <p>用科技赋能沟通，让表达更有温度与力量。</p>
+                    <div class="socials">
+                        <a href="weixin.html" aria-label="微信"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-message"></use></svg></a>
+                        <a href="wangyi.html" aria-label="邮箱"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-mail"></use></svg></a>
+                        <a href="qq.html" aria-label="QQ"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-hash"></use></svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>功能入口</h4>
+                    <ul>
+                        <li><a href="mo.html">智能回答</a></li>
+                        <li><a href="cuowu.html">场景演练</a></li>
+                        <li><a href="gengduo.html">更多功能</a></li>
+                        <li><a href="tupian.html">我们的照片</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>资源</h4>
+                    <ul>
+                        <li><a href="index.html#guide">使用指南</a></li>
+                        <li><a href="guanyu.html">关于我们</a></li>
+                        <li><a href="wangyi.html">联系我们</a></li>
+                        <li><a href="theme-toggle.html">主题演示</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>法律条款</h4>
+                    <ul>
+                        <li><a href="yinsi.html">隐私政策</a></li>
+                        <li><a href="fuwu.html">服务协议</a></li>
+                        <li><a href="cookie.html">Cookie 政策</a></li>
+                        <li><a href="yinsihw.html">隐私说明</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 魔镜智言科技有限公司. 保留所有权利.</p>
+                <div>
+                    <a href="yinsi.html">隐私政策</a>
+                    <a href="fuwu.html">服务协议</a>
+                    <a href="cookie.html">Cookie 政策</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/ui.js" defer></script>
+<script src="assets/page-transition.js" defer></script>
+</body>
+</html>
